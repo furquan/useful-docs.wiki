@@ -1,1 +1,1 @@
-[Memory](https://github.com/furquan/useful-docs/wiki/Home/Memory)
+[Memory](https://github.com/furquan/useful-docs/wiki/Memory)
