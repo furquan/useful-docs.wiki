@@ -1,1 +1,1 @@
-Welcome to the useful-docs wiki!
+[Memory](https://github.com/furquan/useful-docs/wiki/Home/Memory)
