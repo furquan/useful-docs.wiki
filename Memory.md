@@ -1,0 +1,1 @@
+* [NUMA deep dive series](https://frankdenneman.nl/2016/07/06/introduction-2016-numa-deep-dive-series/)
